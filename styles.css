@@ -8,6 +8,8 @@
   --coral: #dc604b;
   --moss: #687843;
   --graphite: #30353a;
+  --steel: #315f7d;
+  --gold: #b7852f;
   --white: #ffffff;
   --shadow: 0 18px 40px rgba(23, 23, 23, 0.12);
 }
@@ -115,7 +117,9 @@ a {
 }
 
 .hero-content {
-  width: min(760px, 100%);
+  width: 100%;
+  max-width: 760px;
+  min-width: 0;
 }
 
 .eyebrow,
@@ -222,8 +226,20 @@ h3 {
 }
 
 .section-inner {
-  width: min(1120px, 100%);
+  width: 100%;
+  max-width: 1120px;
+  min-width: 0;
   margin: 0 auto;
+}
+
+.snapshot-grid > *,
+.about-grid > *,
+.contact-grid > *,
+.section-heading > *,
+.timeline-item > *,
+.project-card,
+.project-body {
+  min-width: 0;
 }
 
 .snapshot-grid,
@@ -294,7 +310,7 @@ h3 {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -348,6 +364,14 @@ h3 {
 
 .media-moss {
   background: var(--moss);
+}
+
+.media-steel {
+  background: var(--steel);
+}
+
+.media-gold {
+  background: var(--gold);
 }
 
 .project-body {
