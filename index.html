@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minh Nguyen | Quant, ML, and Systems</title>
+    <meta
+      name="description"
+      content="Minh Nguyen's portfolio across quantitative research, scientific machine learning, database systems, and advanced mathematics."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Go to homepage">Minh Nguyen</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#honors">Honors</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Intro">
+        <div class="hero-content">
+          <p class="eyebrow">Computer Science + Advanced Mathematics</p>
+          <h1>Minh Nguyen</h1>
+          <p class="hero-copy">
+            Honors College student at Michigan State University building at the
+            intersection of quantitative research, scientific machine learning,
+            mathematical problem solving, and database-backed AI systems.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#work">View Work</a>
+            <a class="button secondary" href="#contact">Contact Minh</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-band" aria-label="Snapshot">
+        <div class="section-inner snapshot-grid">
+          <div>
+            <p class="section-kicker">Snapshot</p>
+            <h2>Quantitative, mathematical, and systems-minded.</h2>
+          </div>
+          <div class="snapshot-copy">
+            <p>
+              Minh is pursuing a B.S. in Computer Science and Advanced
+              Mathematics at Michigan State University, with a 3.8 GPA and
+              coursework spanning analysis, algebra, probability, statistics,
+              combinatorics, graph theory, numerical methods, and differential
+              equations.
+            </p>
+            <div class="quick-facts" aria-label="Quick facts">
+              <span>MSU Honors College</span>
+              <span>Class of 2027</span>
+              <span>East Lansing, MI</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="section-inner">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Selected Work</p>
+              <h2>Projects and research directions</h2>
+            </div>
+            <div class="filter-group" aria-label="Filter projects">
+              <button class="filter-button is-active" type="button" data-filter="all">
+                All
+              </button>
+              <button class="filter-button" type="button" data-filter="quant">
+                Quant
+              </button>
+              <button class="filter-button" type="button" data-filter="ml">
+                ML
+              </button>
+              <button class="filter-button" type="button" data-filter="systems">
+                Systems
+              </button>
+              <button class="filter-button" type="button" data-filter="math">
+                Math
+              </button>
+            </div>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card" data-category="quant">
+              <div class="project-media media-teal">
+                <span>QR</span>
+              </div>
+              <div class="project-body">
+                <p class="project-type">Quant Research</p>
+                <h3>Systematic SPY Trading Research</h3>
+                <p>
+                  Built a reproducible Python research pipeline for predicting
+                  next-day SPY direction using market, momentum, volatility,
+                  drawdown, correlation, and cross-asset features.
+                </p>
+                <ul class="card-list">
+                  <li>Rolling walk-forward validation</li>
+                  <li>Long/cash and long/short backtests</li>
+                  <li>Sharpe, drawdown, turnover, and cost sensitivity</li>
+                </ul>
+                <a href="https://github.com/minhcool" target="_blank" rel="noreferrer">
+                  GitHub Profile
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="ml research">
+              <div class="project-media media-coral">
+                <span>ML</span>
+              </div>
+              <div class="project-body">
+                <p class="project-type">Scientific ML</p>
+                <h3>Deep Generative Models for Science</h3>
+                <p>
+                  Researching representation learning for scientific datasets,
+                  including scanning electron microscopy images and
+                  high-dimensional chemistry data.
+                </p>
+                <ul class="card-list">
+                  <li>Variational Autoencoders in PyTorch</li>
+                  <li>Scientific preprocessing pipelines</li>
+                  <li>Latent representation evaluation</li>
+                </ul>
+                <a href="#experience">Research Details</a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="systems">
+              <div class="project-media media-graphite">
+                <span>SQL</span>
+              </div>
+              <div class="project-body">
+                <p class="project-type">AI Systems</p>
+                <h3>Human-in-the-Loop Text-to-SQL Agent</h3>
+                <p>
+                  Developed a natural-language SQL workflow at VecML where
+                  users could inspect, edit, and approve generated queries
+                  before execution.
+                </p>
+                <ul class="card-list">
+                  <li>MCP tools for external database systems</li>
+                  <li>Approved read and write operations</li>
+                  <li>Interactive spreadsheet-style query results</li>
+                </ul>
+                <a href="#experience">Experience Details</a>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="math research">
+              <div class="project-media media-moss">
+                <span>ALG</span>
+              </div>
+              <div class="project-body">
+                <p class="project-type">Mathematical Research</p>
+                <h3>Linear Syzygy Graphs</h3>
+                <p>
+                  Studying structural properties of linear syzygy graphs tied to
+                  monomial ideals through combinatorial commutative algebra and
+                  graph theory.
+                </p>
+                <ul class="card-list">
+                  <li>Connectivity and diameter bounds</li>
+                  <li>Extremal constructions</li>
+                  <li>Working paper in preparation</li>
+                </ul>
+                <a href="#experience">Research Details</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="experience">
+        <div class="section-inner">
+          <div class="section-heading compact">
+            <div>
+              <p class="section-kicker">Experience</p>
+              <h2>Research and engineering</h2>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <div>
+                <p class="timeline-date">Sept 2025 - Present</p>
+                <h3>Undergraduate Researcher, Scientific Machine Learning</h3>
+                <p class="timeline-place">
+                  Michigan State University, Prof. H. Metin Aktulga
+                </p>
+              </div>
+              <p>
+                Designs and trains VAE models in PyTorch, builds preprocessing
+                pipelines, and evaluates model behavior across architectures,
+                training configurations, and scientific datasets.
+              </p>
+            </article>
+
+            <article class="timeline-item">
+              <div>
+                <p class="timeline-date">May 2024 - Present</p>
+                <h3>Undergraduate Researcher, Combinatorial Commutative Algebra</h3>
+                <p class="timeline-place">
+                  Collaboration with Prof. Hai Long Dao and Prof. Hoai Dao
+                </p>
+              </div>
+              <p>
+                Develops proofs about algebraic invariants, graph structure,
+                extremal constructions, connectivity, and diameter bounds for
+                linear syzygy graphs associated with monomial ideals.
+              </p>
+            </article>
+
+            <article class="timeline-item">
+              <div>
+                <p class="timeline-date">May 2026 - July 2026</p>
+                <h3>Software Engineer Intern</h3>
+                <p class="timeline-place">VecML, Bellevue, WA</p>
+              </div>
+              <p>
+                Built database-connected agent tooling, optimized result
+                processing for tens of thousands of rows per query, and helped
+                turn generated SQL into reviewable workflows inside a web app.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section honors-section" id="honors">
+        <div class="section-inner">
+          <div class="section-heading compact">
+            <div>
+              <p class="section-kicker">Honors</p>
+              <h2>Competitive signals</h2>
+            </div>
+          </div>
+
+          <div class="honors-grid">
+            <article class="honor-card">
+              <p>International Olympiad in Informatics</p>
+              <h3>Bronze Medal</h3>
+              <span>35th IOI, Szeged, Hungary - September 2023</span>
+            </article>
+            <article class="honor-card">
+              <p>ICPC North America Championship</p>
+              <h3>Rank 14 of 52 Teams</h3>
+              <span>Qualified for the 2026 ICPC World Finals</span>
+            </article>
+            <article class="honor-card">
+              <p>Putnam Mathematical Competition</p>
+              <h3>Rank 508 of 3,964</h3>
+              <span>Score 29/120, top 13% - December 2025</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-inner about-grid">
+          <div>
+            <p class="section-kicker">Skills</p>
+            <h2>Tools and technical range</h2>
+          </div>
+          <div class="skills-stack" aria-label="Technical skills">
+            <div>
+              <h3>Programming</h3>
+              <p>C, C++, Java, JavaScript, TypeScript, Python, SQL, R</p>
+            </div>
+            <div>
+              <h3>Machine Learning and Data</h3>
+              <p>PyTorch, TensorFlow, Scikit-learn, Keras, Pandas, NumPy, Matplotlib</p>
+            </div>
+            <div>
+              <h3>Agents and Databases</h3>
+              <p>Model Context Protocol, text-to-SQL, SQL agents, tool calling, database integration</p>
+            </div>
+            <div>
+              <h3>Quantitative Modeling</h3>
+              <p>Time-series analysis, feature engineering, backtesting, walk-forward validation, Monte Carlo simulation</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="section-inner contact-grid">
+          <div>
+            <p class="section-kicker">Contact</p>
+            <h2>Reach out for research, engineering, or quant opportunities.</h2>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:nguy1290@msu.edu">nguy1290@msu.edu</a>
+            <a href="https://github.com/minhcool" target="_blank" rel="noreferrer">
+              GitHub
+            </a>
+            <a
+              href="https://www.linkedin.com/in/minh-nguyen-quang-478a2b245/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span data-year></span> Minh Nguyen. Built as a personal showcase.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
